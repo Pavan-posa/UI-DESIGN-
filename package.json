@@ -1,0 +1,16 @@
+{
+  "name": "pagedesign",
+  "version": "1.0.0",
+  "description": "A page design project",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server",
+    "dev": "http-server -p 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
